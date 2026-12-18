@@ -1,5 +1,7 @@
 # pySocialSchoolsConnect
 
+> **Moved.** This client now lives in [haOuderportaal](https://github.com/sir-Unknown/haOuderportaal), in `custom_components/ouderportalen/clients/socialschools/`, together with the other portal clients and the Home Assistant integration. Its history moved along; this repository is archived.
+
 Async Python client for the unofficial Social Schools (`socialschools.eu`) API. It performs the OAuth2 + PKCE login and exposes the API calls used by the Home Assistant integration [haSocialSchoolsConnect](https://github.com/sir-Unknown/haSocialSchoolsConnect).
 
 ## Usage
